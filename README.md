@@ -1,10 +1,10 @@
-# 🧪 Pet Pet Project — FastAPI + PostgreSQL + Autotests + Allure
+# Pet Pet Project — FastAPI + PostgreSQL + Autotests + Allure
 
 Проект для отработки end-to-end тестирования и построения API с использованием реальной базы данных PostgreSQL и автотестов с отчетностью в Allure.
 
 ---
 
-## ⚙️ Стек технологий
+##  Стек технологий
 
 - **FastAPI** — REST API backend
 - **PostgreSQL** — база данных
@@ -38,7 +38,7 @@ pet_pet_project_1/
 
 ```bash
 pip install -r requirements.txt
-⚠️ Если используешь виртуальное окружение (venv), не забудь активировать:
+    Если используешь виртуальное окружение (venv), не забудь активировать:
 
 bash
 Копировать
@@ -113,7 +113,7 @@ blogdb создана
 
 Таблица posts реально создаётся (проверь в pgAdmin)
 
-✨ Особенности логики
+    Особенности логики
 После 20 постов таблица автоматически очищается, и остаётся только последний созданный.
 
 Тест test_cleanup_after_20_posts() проверяет это поведение шаг за шагом с отчётом в Allure.
