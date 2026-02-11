@@ -36,7 +36,7 @@ pet_pet_project_1/
 
 ### 1.   Установить зависимости
 
-```bash
+bash
 pip install -r requirements.txt
     Если используешь виртуальное окружение (venv), не забудь активировать:
 
